@@ -1,8 +1,8 @@
 //your variable declarations here
 Spaceship spaceship;
 Star[] stars;
-ArrayList<Bullet> bullets = new ArrayList();
-ArrayList<Asteroid> asteroids = new ArrayList();
+ArrayList < Bullet > bullets = new ArrayList();
+ArrayList < Asteroid > asteroids = new ArrayList();
 int seconds = 0;
 public void setup() 
 {
