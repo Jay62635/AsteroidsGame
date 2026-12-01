@@ -37,10 +37,7 @@ public void draw()
     asteroids.get(i).astmove();
     asteroids.get(i).show();
     if (dist((float) asteroids.get(i).getmyCenterX(),(float) asteroids.get(i).getmyCenterY(), (float)spaceship.getmyCenterX(), (float) spaceship.getmyCenterY())<10)
-      asteroids.remove(i);
-    if (dist((float) asteroids.get(i).getmyCenterX(),(float) asteroids.get(i).getmyCenterY(), (float)spaceship.getmyCenterX(), (float) spaceship.getmyCenterY())<10){
-      asteroids.remove(i);
-      
+      asteroids.remove(i); 
     }
    seconds += 1;
   }
