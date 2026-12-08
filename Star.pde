@@ -8,9 +8,9 @@ class Star //note that this class does NOT extend Floater
     mySize = (int)(Math.random()*8);
   }
   public void show() {
-    fill(color((int)(Math.random()*256),(int)(Math.random()*256),(int)(Math.random()*256)));
+    fill(color((int)(Math.random()*256), (int)(Math.random()*256), (int)(Math.random()*256)));
     noStroke();
-    ellipse(myCenterX,myCenterY,mySize,mySize);
+    ellipse(myCenterX, myCenterY, mySize, mySize);
     stroke(255);
   }
 }
